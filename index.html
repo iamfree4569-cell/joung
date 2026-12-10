@@ -11,10 +11,10 @@
 /* VOICE formal document, calm and exact
    IDEA a museum object label / catalogue card for one person's career
    PICTURE a bronze timeline band, 2022–2026, career and training placed at true time scale
-   COLOUR white ground, bronze #8a5a22 dominant band, verdigris #2e6f63 support, ink #1d1a16
+   COLOUR white ground, bright honey #ffe0a8 band, amber bronze #b8701a accent, verdigris #17a08a support, ink #2a241c
    TYPE Noto Serif KR display + Noto Sans KR text
    LAYOUT bronze band with name and key facts over the timeline; then ruled sections in one width */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15130f);--ink:light-dark(#1d1a16,#efe8dc);--mute:light-dark(#62584b,#b4a893);--rule:light-dark(#e3dbcf,#3a342b);--br:light-dark(#8a5a22,#c58a45);--brd:light-dark(#6e4517,#2a1f12);--vg:light-dark(#2e6f63,#6fb5a5);--tint:light-dark(#f7f2ea,#1e1b16)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15130f);--ink:light-dark(#2a241c,#f3ede3);--mute:light-dark(#6b6052,#c2b7a4);--rule:light-dark(#efe6d6,#453e33);--br:light-dark(#b8701a,#f0ad55);--brd:light-dark(#ffe0a8,#4a3418);--vg:light-dark(#17a08a,#6fd8c3);--tint:light-dark(#fff7e8,#25211b);--top-ink:light-dark(#3d2a10,#fff1dc);--top-acc:light-dark(#9a5a0e,#ffd08a);--top-dim:light-dark(#8a7458,#c9ad85)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
@@ -29,15 +29,15 @@ h1,h2{font-family:"Noto Serif KR",serif;letter-spacing:-.02em;line-height:1.1;ma
 <body>
 
 <style>
-.top{background:var(--brd);color:#f6ecdc;padding-block:clamp(28px,4vw,52px) 0}
-.top .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px;align-items:end}
-.kicker{font-size:15px;color:#e2c79f;margin:0 0 10px}
+.top{background:var(--brd);color:var(--top-ink);padding-block:clamp(28px,4vw,52px) 0}
+.top>.wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px;align-items:end}
+.kicker{font-size:15px;color:var(--top-acc);margin:0 0 10px}
 .top h1{font-size:clamp(36px,6vw,52px)}
-.top h1 span{font-size:.5em;font-weight:500;color:#e2c79f;margin-left:.4em}
+.top h1 span{font-size:.5em;font-weight:500;color:var(--top-acc);margin-left:.4em}
 .facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:0;font-size:15px}
-.facts dt{color:#e2c79f}.facts dd{margin:0}
-.blank{color:#bfa987}
-@media(max-width:700px){.top .wrap{grid-template-columns:minmax(0,1fr)}}
+.facts dt{color:var(--top-acc)}.facts dd{margin:0}
+.blank{color:var(--top-dim)}
+@media(max-width:700px){.top>.wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="top">
   <div class="wrap">
